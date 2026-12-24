@@ -1,0 +1,98 @@
+{
+ "prospect": {
+  "handle": "realtheoecom",
+  "name": "Théo",
+  "followers": 27900,
+  "bio": "🇦🇪 Dubai\nSeul en France avec ce business\n5M€ en Ecom | 300k€ MRR SaaS\nJe développe des Ecom + Saas\nyoutube.com/@realtheoecom?si=V5HV07FoyIU7WfbS",
+  "link_in_bio": "https://youtube.com/@realtheoecom?si=V5HV07FoyIU7WfbS",
+  "offer_name": "[CONFIRM]",
+  "niche": "ecom",
+  "proof_points": [
+   "5M€ en Ecom",
+   "300k€ MRR SaaS"
+  ],
+  "audience_pain": [],
+  "followers_exact": false,
+  "display_handle": "@realtheoecom"
+ },
+ "leak": {
+  "type": "video_only",
+  "label": "Le lien en bio envoie sur YouTube, pas sur l'offre",
+  "evidence": "Lien en bio : https://youtube.com/@realtheoecom?si=V5HV07FoyIU7WfbS (chaîne YouTube). L'offre existe pourtant : https://www.hilivay.com/incubateur, trouvée seulement via la description de la chaîne. Aucun chemin direct depuis Instagram.",
+  "cost": "L'audience Instagram atterrit sur une chaîne, pas sur une offre. L'attention est captée puis relâchée : rien ne transforme un spectateur en candidat qualifié, et l'incubateur ne reçoit que le trafic qui a pensé à creuser deux niveaux plus loin."
+ },
+ "mechanism": "webinar",
+ "spine": {
+  "hero_headline": "Comment je construis des marques e-commerce qui financent un SaaS — l'ordre d'opérations exact, en direct",
+  "sales_headline": "Le même ordre d'opérations, appliqué à ta marque — de la première vente rentable au logiciel qui encaisse à ta place",
+  "pillars": [
+   {
+    "title": "La marque d'abord, le produit ensuite",
+    "promise": "Tant que tu vends un produit, tu recommences à zéro à chaque saison. Une marque, elle, capitalise.",
+    "detail": "La grille que j'applique avant de dépenser un euro en acquisition : une demande déjà existante, une marge qui absorbe un coût d'acquisition réel, un angle que personne n'occupe. On passe les trois filtres un par un, sur des exemples pris dans mes propres marques."
+   },
+   {
+    "title": "L'acquisition payante, palier par palier",
+    "promise": "Le scale ne se décide pas, il se mérite : un palier, une preuve chiffrée, puis le suivant.",
+    "detail": "La structure de compte publicitaire que j'utilise pour monter le budget sans casser la rentabilité : ce qu'on teste, dans quel ordre, ce qu'on coupe, et le seul indicateur qui autorise à passer au palier au-dessus."
+   },
+   {
+    "title": "Le SaaS qui sort de l'ecom",
+    "promise": "Le logiciel ne vient pas d'une idée de logiciel. Il vient du problème que tu as résolu cent fois pour toi-même.",
+    "detail": "Comment un outil interne devient un produit facturé : repérer le process que tu refais à la main, le sortir de ta boutique, le vendre aux gens qui ont exactement le même problème. C'est ce qui transforme un chiffre d'affaires cyclique en revenu récurrent."
+   }
+  ],
+  "offer": {
+   "name": "[CONFIRM]",
+   "outcome": "Tu sors avec une marque qui encaisse son coût d'acquisition, un compte publicitaire structuré par paliers, et la première brique de récurrent posée sur un process que tu maîtrises déjà.",
+   "inclusions": [
+    "Accompagnement sur 90 jours, du choix de la marque au premier palier de budget tenu",
+    "Un point hebdomadaire en groupe : comptes publicitaires ouverts, chiffres à l'écran",
+    "Audit de l'offre et de la boutique avant la première mise en ligne — on ne lance pas sur une offre qui ne tient pas",
+    "Les grilles, scripts et structures de campagne utilisés sur mes propres marques",
+    "Le passage ecom → récurrent : repérer le process à productiser, et par quoi commencer"
+   ],
+   "guarantee": "[CONFIRM]"
+  },
+  "gifts": [
+   {
+    "title": "La grille de sélection de marque — trois filtres, un score, une décision",
+    "why": "Elle transforme la promesse du premier pilier en action le soir même. Celui qui l'ouvre arrive au live avec une marque en tête et une vraie question, pas une question de curieux."
+   },
+   {
+    "title": "Le modèle de structure de compte publicitaire par paliers",
+    "why": "Il désamorce « je ne sais pas par où commencer en acquisition » avant même le live, et rend le deuxième pilier concret au lieu de rester théorique."
+   }
+  ],
+  "voice": {
+   "tone": "Direct, opérateur, chiffré. On parle en marge, en coût d'acquisition et en récurrent, pas en motivation. Tutoiement systématique, phrases courtes.",
+   "do": [
+    "Chiffrer chaque affirmation : marge, coût d'acquisition, MRR",
+    "Parler d'abord depuis ses propres marques, ensuite depuis les autres",
+    "Nommer ce qui ne marche pas chez le lecteur avant de proposer quoi que ce soit",
+    "Une idée par phrase, pas de paragraphe-fleuve",
+    "Tutoyer, toujours"
+   ],
+   "dont": [
+    "Promettre un revenu ou un délai qui n'a pas été mesuré",
+    "Le vocabulaire « liberté financière », « mindset », « lifestyle »",
+    "Les emojis en rafale et les majuscules d'insistance",
+    "Dire « formation » : il affiche publiquement ne pas en vendre",
+    "Vouvoyer, ou parler à la troisième personne"
+   ]
+  }
+ },
+ "house": {
+  "operator_name": "Rayan Bouzhar",
+  "operator_handle": "rayanbouzhar1",
+  "calendly": "[CONFIRM]",
+  "loom": "[CONFIRM]",
+  "case_studies": []
+ },
+ "brand": {
+  "accent": "#d6b04c",
+  "bg": "#0b0b0d",
+  "font": "Inter"
+ },
+ "mode": "funnel"
+}

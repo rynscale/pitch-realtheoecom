@@ -1,0 +1,82 @@
+{
+ "generated": "2026-12-24T15:17:03.708920+00:00",
+ "handle": "realtheoecom",
+ "brand": {
+  "accent": "#ffe600",
+  "accent_source": "css de https://www.hilivay.com/incubateur",
+  "bg": "#0b0b0d",
+  "neutral_only": false,
+  "on_accent": "#0b0b0d",
+  "palette": [
+   {
+    "hex": "#ffe600",
+    "n": 2
+   }
+  ]
+ },
+ "images": [
+  {
+   "role": "avatar",
+   "file": "assets/img/avatar.jpg",
+   "w": 900,
+   "h": 900,
+   "source": "youtube:https://youtube.com/@realtheoecom?si=V5HV07FoyIU7WfbS",
+   "alt": "realtheoecom"
+  },
+  {
+   "role": "banner",
+   "file": "assets/img/banner.jpg",
+   "w": 1060,
+   "h": 175,
+   "source": "youtube:https://youtube.com/@realtheoecom?si=V5HV07FoyIU7WfbS",
+   "alt": "realtheoecom"
+  },
+  {
+   "role": "thumbnail",
+   "file": "assets/img/thumb-1.jpg",
+   "w": 720,
+   "h": 404,
+   "source": "youtube:Vs0yI-aeSzQ",
+   "alt": "Vignette de vidéo"
+  },
+  {
+   "role": "thumbnail",
+   "file": "assets/img/thumb-2.jpg",
+   "w": 720,
+   "h": 404,
+   "source": "youtube:5GDsc0Yt0AQ",
+   "alt": "Vignette de vidéo"
+  },
+  {
+   "role": "thumbnail",
+   "file": "assets/img/thumb-3.jpg",
+   "w": 720,
+   "h": 404,
+   "source": "youtube:BVU7D-PqhRI",
+   "alt": "Vignette de vidéo"
+  }
+ ],
+ "testimonials": [],
+ "claims": [
+  {
+   "text": "J’ai généré 5m en ligne sans vendre une seule formation Lance ton premier Ecom SaaS avec nous ⬇️ https://www.hilivay.com/incubateur",
+   "source": "https://youtube.com/@realtheoecom?si=V5HV07FoyIU7WfbS",
+   "verbatim": true
+  },
+  {
+   "text": "Incubateur ecom + SaaS Le modèle ecom que j’utilise pour générer 100 000 à 150 000 € de profit par mois, avec 50 à 60 % de marge.",
+   "source": "https://www.hilivay.com/incubateur",
+   "verbatim": true
+  }
+ ],
+ "niche_detail": "Incubateur HILIVAY",
+ "person_first_name": "Théo",
+ "sources": {
+  "link_in_bio": "https://youtube.com/@realtheoecom?si=V5HV07FoyIU7WfbS",
+  "youtube": "https://youtube.com/@realtheoecom?si=V5HV07FoyIU7WfbS",
+  "site": "https://www.hilivay.com/incubateur"
+ },
+ "notes": [
+  "Site trouve via la description YouTube : https://www.hilivay.com/incubateur"
+ ]
+}
